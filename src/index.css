@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 30% 7%;
+    --foreground: 40 20% 95%;
+
+    --card: 220 25% 12%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 220 25% 12%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 40 45% 57%;
+    --primary-foreground: 220 30% 7%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 40 20% 90%;
+
+    --muted: 220 15% 20%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 40 45% 57%;
+    --accent-foreground: 220 30% 7%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 22%;
+    --ring: 40 45% 57%;
+
+    --radius: 0.5rem;
+
+    --gold: 40 45% 57%;
+    --gold-light: 40 50% 72%;
+    --gold-dark: 40 40% 42%;
+    --navy: 220 30% 7%;
+    --navy-light: 220 25% 14%;
+    --navy-medium: 220 20% 20%;
+
+    --sidebar-background: 220 25% 10%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 40 45% 57%;
+    --sidebar-primary-foreground: 220 30% 7%;
+    --sidebar-accent: 220 20% 18%;
+    --sidebar-accent-foreground: 40 20% 90%;
+    --sidebar-border: 220 15% 20%;
+    --sidebar-ring: 40 45% 57%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .gold-gradient {
+    @apply bg-gradient-to-r from-[hsl(40,45%,57%)] via-[hsl(40,50%,72%)] to-[hsl(40,45%,57%)];
+  }
+
+  .gold-text {
+    @apply text-transparent bg-clip-text bg-gradient-to-r from-[hsl(40,45%,57%)] via-[hsl(40,50%,72%)] to-[hsl(40,45%,57%)];
+  }
+
+  .gold-border {
+    @apply border-[hsl(40,45%,57%)/0.3];
+  }
+
+  .glass-card {
+    @apply bg-[hsl(220,25%,12%)/0.8] backdrop-blur-md border border-[hsl(40,45%,57%)/0.1];
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28 lg:py-32 px-4 md:px-8;
+  }
+
+  .gold-divider {
+    @apply w-16 h-[2px] bg-gradient-to-r from-transparent via-[hsl(40,45%,57%)] to-transparent;
+  }
+}
